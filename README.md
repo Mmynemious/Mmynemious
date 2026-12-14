@@ -8,13 +8,13 @@ I want to work with iPSCs to develop organoids and organ-on-a-chip systems for p
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yara-ismail-biotech/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3668--8789-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-3668-8789)
 [![Medium](https://img.shields.io/badge/Medium-essays-000?style=flat-square&logo=medium)](https://medium.com/@yaraismail2611)
-[![YouTube](https://img.shields.io/badge/YouTube-channel-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@YOUTUBE_HANDLE)
+[![Substack](https://img.shields.io/badge/Substack-essays-FF6719?style=flat-square&logo=substack&logoColor=white)](https://SUBSTACK_LINK)
 
 ## Now
 
 - **BBB gene conservation** with the Clelland Lab, UCSF (remote): how blood-brain-barrier transporter genes differ across human, mouse and macaque. [Project site](https://bbb-gene-conservation.vercel.app)
-- **[Theioptera](https://theioptera.lovable.app/)**: an AI platform for life scientists, which I founded.
+- **[Theioptera](https://theioptera.com/welcome)**: an AI platform for life scientists, which I founded.
 
-## Publication
+## Publications
 
 Ponirakis G., [...] Ismail Y., et al. *Increased C-reactive protein is associated with corneal nerve loss and painful neuropathic symptoms in Type 2 diabetes mellitus.* Journal of Diabetes Investigation, 2026. [doi:10.1111/jdi.70246](https://doi.org/10.1111/jdi.70246)
